@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:46:49.306321+08:00",
+  "updated_at": "2026-12-01T10:47:09.898789+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,26 +7,26 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 59492,
-      "change": 1.28
+      "price": 60258,
+      "change": -0.2
     },
     "ETH": {
-      "price": 1656.7,
-      "change": 1.79
+      "price": 1688.08,
+      "change": 1.09
     },
     "SOL": {
-      "price": 71.49,
-      "change": 2.26
+      "price": 73.46,
+      "change": 2.35
     }
   },
   "articles": [
     {
-      "title": "日本連鎖咖啡品牌三大指標案推進！普達系統預計 12 月底掛牌上櫃",
-      "url": "https://finance.technews.tw/2026/11/30/pos-system/",
+      "title": "中國管制人型、帶腿機器人出口，強化科技戰略布局",
+      "url": "https://technews.tw/2026/12/01/china-controls-export-of-legged-robots-with-possible-military-use/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:38:45+08:00",
-      "description": "端點銷售系統供應商普達系統明日將舉辦業績發表會，董事長翁宗斌表示，目前透過併購海外當地通路商直攻大型零售終端市 [&#8230;]",
+      "published_at": "2026-12-01T10:45:35+08:00",
+      "description": "中國宣布將對具潛在軍事用途的人型及其他帶腿式機器人出口實施管制，新規將於年底正式生效。這顯示北京正尋求在尖端科 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -34,12 +34,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "弘塑張鴻泰：當前 AI 需求未見減緩，2027 年公司肯定兩位數成長",
-      "url": "https://finance.technews.tw/2026/11/30/grand-process-technology-gptc-confident-of-double-digit-growth-by-2027/",
+      "title": "加拿大小鎮接連地震，科學家發現恐與碳封存有關",
+      "url": "https://technews.tw/2026/12/01/rare-earthquake-in-small-canadian-town-may-be-linked-to-carbon-sequestration-scientists-find/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:31:14+08:00",
-      "description": "弘塑科技董事長張鴻泰於櫃買中心第三季業績發表會後接受記者聯訪時表示，AI浪潮帶動的需求來得又急又快，目前訂單未 [&#8230;]",
+      "published_at": "2026-12-01T10:43:58+08:00",
+      "description": "為了減緩全球暖化，碳捕捉與封存，被視為化石燃料產業實現淨零排放的重要技術。然而，將大量二氧化碳注入地下，可能帶 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -47,12 +47,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "弘塑 2027 年營收看增逾五成，訂單能見度達 2028 年啟動海內外擴產",
-      "url": "https://finance.technews.tw/2026/11/30/grand-process-technologys-revenue-projected-to-grow-over-50-by-2027/",
+      "title": "DeepSeek 擴大徵才搶進 AI 代理，瞄準辦公自動化市場",
+      "url": "https://technews.tw/2026/12/01/deepseek-is-hiring-to-build-ai-agents-for-office-tasks-like-drafting-and-slides/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:30:06+08:00",
-      "description": "弘塑科技董事長張鴻泰於櫃買中心第三季業績發表中指出，受惠於半導體先進封裝與AI、高效能運算（HPC）晶片需求強 [&#8230;]",
+      "published_at": "2026-12-01T10:40:28+08:00",
+      "description": "中國人工智慧公司深度求索（DeepSeek）正加快布局 AI 代理（AI agents）領域，近期在杭州與北京 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -60,12 +60,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 資料中心耗電耗水引民怨，歐洲反對聲浪跨國串連",
-      "url": "https://technews.tw/2026/11/30/cross-border-opposition-to-ai-data-centers-grows-across-europe/",
+      "title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
+      "url": "https://finance.technews.tw/2026/12/01/us-stocks-bottoming-ackman-fed-meeting-rally-potential/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:20:14+08:00",
-      "description": "隨 AI 熱潮席捲全球，資料中心在歐洲各地迅速擴張，但耗電、耗水、污染及土地利用爭議，讓歐洲民眾對資料中心的反 [&#8230;]",
+      "published_at": "2026-12-01T10:35:49+08:00",
+      "description": "美國避險基金大亨艾克曼（Bill Ackman）看好美股將在今年底前迎來一波多頭行情，認為隨著企業獲利強勁、股 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -73,12 +73,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "中國臨床實驗占比躍居全球第一，歐洲藥廠憂創新動能流失",
-      "url": "https://technews.tw/2026/11/30/china-widens-lead-in-clinical-trials-as-west-falls-behind/",
+      "title": "30 年規格首更新！台積電、ASML 開發大型化光罩，拚 2033 年商用化",
+      "url": "https://technews.tw/2026/12/01/asml-tsmc-euv/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:10:44+08:00",
-      "description": "中國已成為全球最大的臨床實驗基地，領先幅度持續擴大，引發歐洲擔憂新藥取得與未來研發投資恐受衝擊。 《金融時報》 [&#8230;]",
+      "published_at": "2026-12-01T10:31:34+08:00",
+      "description": "艾司摩爾（ASML）與台積電正攜手推動極紫外光（EUV）曝光設備所使用的光罩大型化，計畫將現行邊長 6 英吋的 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -86,12 +86,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "只換攻擊方法，AI 監控器的漏報率從 0.5% 飆升到 23%",
-      "url": "https://infosecu.technews.tw/2026/11/30/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "title": "美三大電信合資平台正式上路，推動低軌衛星與地面行動網路深度整合",
+      "url": "https://technews.tw/2026/12/01/leo-satellite-communication-battle/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T16:00:50+08:00",
-      "description": "英國 AI 安全研究院（UK AI Security Institute）以 OpenAI 曾上線使用、建構於 [&#8230;]",
+      "published_at": "2026-12-01T10:30:29+08:00",
+      "description": "美國電信業正加速將衛星連線從太空帶回地面。向來競爭激烈的 AT&#38;T、T-Mobile 與 Verizo [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -99,12 +99,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "黃仁勳赴國會聽證前夕，川普力挺並稱超強晶片將登場",
-      "url": "https://technews.tw/2026/11/30/jensen-huang-trump-backs-super-chips-congress-hearing/",
+      "title": "財富效應助攻  美網購星期一銷售額衝 156 億美元",
+      "url": "https://technews.tw/2026/12/01/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:50:49+08:00",
-      "description": "美國總統川普表示，輝達執行長黃仁勳將推出兩款新 AI 晶片，效能遠較目前旗艦 Blackwell 先進。川普此 [&#8230;]",
+      "published_at": "2026-12-01T10:25:23+08:00",
+      "description": "美國感恩節促銷檔期是一年一度「撿便宜」的好時機。最新調查顯示，今年「網購星期一」（Cyber Monday）買 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -112,12 +112,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "美出口管制加速本土化！中國封裝廠稱 2.5D 技術與台積電差距縮小",
-      "url": "https://technews.tw/2026/11/30/xinde-semiconductor-osat-advanced-packaging/",
+      "title": "自動化滲透 AI「ARTEX」驚現低級漏洞：不僅傻掃本機自駭，更遭誘餌反奪控制權",
+      "url": "https://infosecu.technews.tw/2026/12/01/artex-ai-penetration-testing-tool-vulnerabilities/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:42:26+08:00",
-      "description": "中國半導體封裝業者芯德半導體 11 月初在港交所掛牌上市，首日收漲超過 28%，成為香港首家以先進封裝為核心業 [&#8230;]",
+      "published_at": "2026-12-01T10:20:45+08:00",
+      "description": "丹麥資安研究團隊 Baldur 近日公布測試結果，指出主打自動化滲透測試的 AI 代理 ARTEX 雖已被網路 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -125,12 +125,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "30 億投資布局 AI 進入收割期，中華精測黃水可：2027 年探針卡有積極成長",
-      "url": "https://finance.technews.tw/2026/11/30/3-billion-investment-in-ai-enters-harvest-phase/",
+      "title": "浩鼎股價跳空衝漲停板！子公司鼎晉長效肉毒新藥三期解盲成功",
+      "url": "https://finance.technews.tw/2026/12/01/successful-deblinding/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:30:51+08:00",
-      "description": "中華精測總經理黃水可於櫃買中心第三季業績發表會後接受媒體聯訪時表示，公司近期的營運成長並非一蹴可幾，而是長期在 [&#8230;]",
+      "published_at": "2026-12-01T10:18:06+08:00",
+      "description": "台灣浩鼎生技子公司鼎晉生技全球首創 760 kDa 長效型 A 型肉毒桿菌素新藥 OBI-858，昨日宣布在台 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -138,12 +138,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "從白內障跨足全年齡眼健康！科明挾三大眼球業務 12 月底掛牌上櫃",
-      "url": "https://finance.technews.tw/2026/11/30/artificial-lens/",
+      "title": "航海家一號成為首個距地球一光日的人造物體，卻在此時停止回傳資料",
+      "url": "https://technews.tw/2026/12/01/voyager-1-first-human-made-object-one-light-day-from-earth-stops-transmitting-data/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:24:35+08:00",
-      "description": "科明儀器今日舉行上櫃前業績發表會，董事長江勁賢表示，受惠台灣邁入超高齡社會所帶來的醫療紅利，以及新產品線陸續到 [&#8230;]",
+      "published_at": "2026-12-01T10:15:20+08:00",
+      "description": "NASA 的航海家 1 號探測器近日寫下新紀錄，成為第一個距離地球達到一個光日的人造物體，距離約為 161 億 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -151,12 +151,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "中華精測營收創新高，全面轉向 AI 與 HPC 探針卡營收預計占比攀升",
-      "url": "https://finance.technews.tw/2026/11/30/chunghwa-precision-test-technology-has-fully-pivoted-toward-ai-and-hpc/",
+      "title": "新加坡加速打造亞洲 AI 樞紐，2026 年數十家 AI 公司進駐或擴點",
+      "url": "https://technews.tw/2026/12/01/openai-to-open-its-first-applied-ai-lab-outside-of-us-in-singapore/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:15:28+08:00",
-      "description": "中華精測於櫃買中心舉辦 2026 年第三季業績發表會，總經理黃水可表示，受惠於全球半導體市場對高階晶片測試需求 [&#8230;]",
+      "published_at": "2026-12-01T10:10:34+08:00",
+      "description": "新加坡正快速鞏固其做為亞洲人工智慧中心的地位。根據彙整資訊，2026 年已有數十家 AI 公司在當地開設或擴大 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -164,12 +164,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "雲豹能源攜手道達爾能源，印尼 3.77 MW 太陽光電案場啟用",
-      "url": "https://technews.tw/2026/11/30/clouded-leopard-energy-partners-totalenergies-3-77-mw-solar-project-commissioned-indonesia/",
+      "title": "馬斯克也喊真香？昔日嫌燃料電池太蠢，SpaceX 擬導入 BE 產品供電",
+      "url": "https://technews.tw/2026/12/01/elon-musk-spacex-adopts-battery-energy-despite-past-fuel-cell-criticism/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T15:12:18+08:00",
-      "description": "雲豹能源持續拓展海外新能源市場，繼日本、澳洲後，進一步深化東南亞布局。雲豹能源宣布，攜手法國能源大廠道達爾能源 [&#8230;]",
+      "published_at": "2026-12-01T10:06:13+08:00",
+      "description": "繼甲骨文之後，馬斯克旗下 SpaceX 也看上燃料電池供電方案。根據路透社援引彭博社報導，SpaceX 計劃於 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -177,12 +177,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "俄羅斯「彼爾姆號」核動力潛艦成軍，首度標配鋯石極音速飛彈",
-      "url": "https://technews.tw/2026/11/30/russian-latest-yasen-m-class-nuclear-sub-perm-has-commissioned/",
+      "title": "三大法人狂掃 537 億引爆 169 檔漲停，台股聚焦 AI 載板、ASIC 與太空 AI",
+      "url": "https://finance.technews.tw/2026/12/01/institutional-investors-buy-53-7-billion-169-stocks-limit-taiwan-focus-ai-substrate-asic-space-ai/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:49:38+08:00",
-      "description": "俄羅斯海軍近日在白海沿岸的北德文斯克為核動力攻擊潛艦「彼爾姆號」（Perm，K-572）舉行升旗儀式，總統普丁 [&#8230;]",
+      "published_at": "2026-12-01T10:00:35+08:00",
+      "description": "台股於 11 月 30 日迎來選後首個完整交易日，市場壓抑許久的多頭買氣全面爆發，加權指數單日狂飆 4.61% [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -190,12 +190,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "OPENPOINT 正式接軌美元穩定幣！幣託打通 7-ELEVEN 點數換 USDT",
-      "url": "https://finance.technews.tw/2026/11/30/7-eleven-openpoint/",
+      "title": "日本擬修法擴大車輛召回範圍，自駕軟體開發商也要負責",
+      "url": "https://technews.tw/2026/12/01/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:46:13+08:00",
-      "description": "美元穩定幣正成為全球金融機構與大型企業競相布局的核心資產，幣託（BitoGroup）今日宣布自 12 月 1  [&#8230;]",
+      "published_at": "2026-12-01T09:55:53+08:00",
+      "description": "日本正準備調整車輛召回制度，將責任範圍從傳統的整車與零件製造商，進一步擴大到自動駕駛軟體的開發者。根據日本國土 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -203,12 +203,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "不只核二、核三，公投過關後台灣還有多少核電籌碼？",
-      "url": "https://technews.tw/2026/11/30/beyond-npp-2-3-taiwan-nuclear-power-options-after-referendum/",
+      "title": "蘋果結盟 BBC、CNN 等逾 20 家權威媒體，全面升級 Siri AI 即時新聞回應與來源導流",
+      "url": "https://technews.tw/2026/12/01/apple-siri-ai-partners-news-media/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:42:47+08:00",
-      "description": "廢除非核家園公投通過後，台灣核能發展再度受到關注。清大原子科學院院長葉宗洸認為，政府除了加速核二、核三重啟作業 [&#8230;]",
+      "published_at": "2026-12-01T09:50:13+08:00",
+      "description": "蘋果（Apple）於美東時間 11 月 30 日宣布，已與多家新聞出版商達成商業合作，將新聞內容導入 Siri [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -216,12 +216,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 資料中心祭高薪搶工班  美營建業缺工加劇",
-      "url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/",
+      "title": "Google 程式設計突圍  AI 平台支出今年首超 Anthropic",
+      "url": "https://technews.tw/2026/12/01/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:30:37+08:00",
-      "description": "美國科技巨頭大舉興建人工智慧（AI）資料中心，為地方經濟注入活水，卻也加劇營建業缺工問題。科技大廠為趕完工投產 [&#8230;]",
+      "published_at": "2026-12-01T09:40:21+08:00",
+      "description": "AI 模型交易平台 OpenRouter 公布，Google 週日（11 月 29 日）在該平台的用戶支出金額 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -229,12 +229,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "帳號遭誤判停權？Google 將擴大簡訊驗證機制",
-      "url": "https://infosecu.technews.tw/2026/11/30/google-account-sms-verification/",
+      "title": "OpenAI 呼應 Anthropic 放慢 AI 發展的主張，奧特曼提議為超級智慧設定能力上限",
+      "url": "https://technews.tw/2026/12/01/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:26:11+08:00",
-      "description": "Google 帳號不僅是使用者存取電子郵件、雲端硬碟及相簿等服務的重要管道，也是許多第三方平台的登入憑證，一旦 [&#8230;]",
+      "published_at": "2026-12-01T09:35:49+08:00",
+      "description": "OpenAI 執行長山姆‧奧特曼（Sam Altman）與總裁葛雷格‧布羅克曼（Greg Brockman）於 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -242,12 +242,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
-      "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/",
+      "title": "德國電動車 2027 年需求首破百萬，產能不足交車久成隱憂",
+      "url": "https://technews.tw/2026/12/01/german-ev-demand-exceeds-1-million-2027-production-shortage-long-deliveries/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:20:45+08:00",
-      "description": "根據 TrendForce 最新 MLCC 產業研究，美國通膨黏性推升利率，加上 AI 應用占據關鍵零組件產能 [&#8230;]",
+      "published_at": "2026-12-01T09:30:09+08:00",
+      "description": "德國電動車需求快速成長，明年純電動車新車登記數預計首度突破 100 萬輛。然而，德國車廠低估需求，產能及零組件 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -255,12 +255,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
-      "url": "https://finance.technews.tw/2026/11/30/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire/",
+      "title": "攜手對抗愛滋 20 週年，蘋果 (RED) 系列五款新品亮相",
+      "url": "https://technews.tw/2026/12/01/2026-apple-product-red/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:10:11+08:00",
-      "description": "馬斯克（Elon Musk）旗下 SpaceX 與特斯拉（Tesla）據傳逐漸接近達成合併協議，最快今年底或明 [&#8230;]",
+      "published_at": "2026-12-01T09:22:07+08:00",
+      "description": "響應世界愛滋病日（World AIDS Day），並紀念與公益組織 (RED) 合作滿 20 週年，蘋果稍早宣 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -268,12 +268,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
-      "url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/",
+      "title": "輝達大規模布局以色列 AI 設施，計劃配置逾 20 萬顆 GPU",
+      "url": "https://technews.tw/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-11-30T14:04:28+08:00",
-      "description": "市場消息傳出，三星電子上週已向董事會展示首款人型機器人原型，計畫明年 1 月消費性電子展（CES）正式對外亮相 [&#8230;]",
+      "published_at": "2026-12-01T09:20:45+08:00",
+      "description": "人工智慧（AI）晶片大廠輝達今天表示，公司正與相關合作夥伴在以色列大規模興建 AI 基礎設施，這些 AI 設施 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
