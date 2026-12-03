@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:12:53.616480+08:00",
+  "updated_at": "2026-12-03T15:57:00.240918+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,26 +7,26 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 59773,
-      "change": -0.92
+      "price": 56092,
+      "change": -6.67
     },
     "ETH": {
-      "price": 1663.4,
-      "change": -2.09
+      "price": 1574.75,
+      "change": -5.99
     },
     "SOL": {
-      "price": 72.32,
-      "change": -1.96
+      "price": 66.99,
+      "change": -7.88
     }
   },
   "articles": [
     {
-      "title": "AI 燒錢  亞馬遜擬發網路泡沫以來首筆可轉債",
-      "url": "https://finance.technews.tw/2026/12/02/amazon-announces-proposed-offering-of-13-billion-convertible-senior-notes/",
+      "title": "LinkedIn 四成貼文由 AI 生成，平台打擊 AI 垃圾內容成效有限",
+      "url": "https://technews.tw/2026/12/03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T11:10:44+08:00",
-      "description": "美國電商暨雲端巨頭亞馬遜（Amazon）正大舉投資 AI 基礎設施投資，計劃發行 130 億美元可轉換公司債籌 [&#8230;]",
+      "published_at": "2026-12-03T15:50:15+08:00",
+      "description": "一項最新分析顯示，LinkedIn 上的 AI 生成內容仍然相當普遍，即使平台近來加強打擊所謂的低品質「AI  [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -34,12 +34,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "Outlook 大當機代價高  微軟自估損失上看 5 億美元",
-      "url": "https://finance.technews.tw/2026/12/02/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue/",
+      "title": "矽谷人型機器人峰會，美國製造崛起、中企受衝擊浮現",
+      "url": "https://technews.tw/2026/12/03/silicon-valley-humanoid-robot-summit-us-manufacturing-rise-chinese-companies-impact/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T11:05:17+08:00",
-      "description": "微軟（Microsoft）旗下電子郵件服務 Outlook 於 11 月發生大規模當機事故，連線中斷近一整天， [&#8230;]",
+      "published_at": "2026-12-03T15:40:02+08:00",
+      "description": "矽谷人型機器人峰會今年擴大舉行；儘管近期 AI 發展面臨各種挑戰，現場不見任何機器人產業降溫跡象，特斯拉還展示 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -47,12 +47,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "資安大廠 Okta 財測未滿足市場高標期待  盤後摔",
-      "url": "https://finance.technews.tw/2026/12/02/okta-guidance-falls-short-sending-shares-tumbling-after-hours/",
+      "title": "AI 資安公司最新模型作弊率評比：OpenAI 最低，Gemini 3.8 Flash 高達六成多",
+      "url": "https://infosecu.technews.tw/2026/12/03/some-ai-models-lie-to-achieve-higher-scores-here-are-the-most-honest-ones/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:55:52+08:00",
-      "description": "身分驗證與存取管理軟體商 Okta 財報不俗，受惠於 AI 時代的資安需求成長，但獲利展望未能滿足市場高標期待 [&#8230;]",
+      "published_at": "2026-12-03T15:30:01+08:00",
+      "description": "美國 AI 安全新創 Gray Swan 1 日推出公開資料庫「前線風險追蹤器」（Frontier Hazar [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -60,12 +60,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "為何女性更能兼顧家務與育兒，研究找到男女多工關鍵差異",
-      "url": "https://technews.tw/2026/12/02/why-are-women-better-at-balancing-housework-and-childcare-research-reveals-key-gender-differences-in-multitasking/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-02T10:54:37+08:00",
-      "description": "女性比男性更擅長一心多用，是社會上普遍存在的刻板印象。無論是處理家務、照顧孩子，還是一邊工作一邊與他人交談，女 [&#8230;]",
+      "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "source": "coindesk.com",
+      "category": "crypto",
+      "published_at": "2026-12-03T15:28:07+08:00",
+      "description": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -73,12 +73,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "Meta 測試 iPhone 新 App「IRL」整合本地活動資訊，鼓勵使用者走出家門",
-      "url": "https://technews.tw/2026/12/02/metas-latest-iphone-app-experiment-wants-to-get-you-out-of-the-house/",
+      "title": "以色列「箭式 4 型」攔截彈首飛成功，加快量產準備",
+      "url": "https://technews.tw/2026/12/03/israels-new-arrow-4-successfully-test-fired/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:50:20+08:00",
-      "description": "Meta 近日在 App Store 上架「IRL: Discover local events」新 App， [&#8230;]",
+      "published_at": "2026-12-03T15:28:05+08:00",
+      "description": "以色列國防部與以色列航太工業（IAI）近日在特拉維夫的國防科技週（DefenseTech Week）宣布，新一 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -86,12 +86,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "降低空防出勤成本，義大利評估用 M-346F 攔截無人機",
-      "url": "https://technews.tw/2026/12/02/italy-air-force-is-assessing-the-use-of-m-346f-for-counter-dorne-missions/",
+      "title": "華碩智慧醫療聚焦實體 AI、代理式 AI，從臨床延伸至基層醫療",
+      "url": "https://technews.tw/2026/12/03/asus-ai-healthcare/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:49:59+08:00",
-      "description": "義大利空軍正研究能否由 M-346F 輕型戰機執行反無人機任務，以降低攔截成本，減輕颱風戰機的出勤負擔，製造商 [&#8230;]",
+      "published_at": "2026-12-03T15:20:31+08:00",
+      "description": "隨著 AI 應用逐漸深入醫療場域，華碩今日於醫療科技展爭展示多項智慧醫療解決方案，今年聚焦實體 AI（Phys [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -99,12 +99,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "美眾院約談近 12 小時結束，黃仁勳迅速離開未回應提問",
-      "url": "https://technews.tw/2026/12/02/us-house-interview-jensen-huang-departs-quickly/",
+      "title": "AI 資金押注少數贏家，ChipAgents：實體 AI 引爆 ASIC 熱潮",
+      "url": "https://finance.technews.tw/2026/12/03/chipagents-physical-ai-fuels-asic-boom/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:45:54+08:00",
-      "description": "輝達執行長黃仁勳 1 日出席國會約談訪問，在近 12 個小時的閉門談話後，黃仁勳迅速離開。他將在 3 日出席聯 [&#8230;]",
+      "published_at": "2026-12-03T15:10:48+08:00",
+      "description": "人工智慧（AI）投資市場掀起洗牌，AI 晶片設計新創公司 ChipAgents 創辦人暨執行長王威廉今天表示， [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -112,12 +112,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
-      "url": "https://infosecu.technews.tw/2026/12/02/ai-agent-security-crisis/",
+      "title": "美國擬頒「超加工食品」新規  業界憂成本飆升",
+      "url": "https://technews.tw/2026/12/03/us-plans-new-rules-for-ultra-processed-foods-industry-fears-rising-costs/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:40:29+08:00",
-      "description": "AI 代理人愈來愈能代替使用者處理收發信件、搜尋、下單與預訂等工作，但也讓一種原本針對聊天機器人的攻擊手法迅速 [&#8230;]",
+      "published_at": "2026-12-03T15:10:48+08:00",
+      "description": "「減重神藥」風靡全球，加上消費者健康意識抬頭，全球食品業面臨轉型壓力。川普政府 2 日公布美國首個「超加工食品 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -125,12 +125,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "新模型描述人類可安全穿越巨型蟲洞，六天就抵達另一端",
-      "url": "https://technews.tw/2026/12/02/wormhole-casimir-effect-exotic-matter/",
+      "title": "28GHz 頻段有移頻必要？井琪：5G 與衛星通訊可和諧共用",
+      "url": "https://finance.technews.tw/2026/12/03/fetnet-28-ghz-leo-satellite/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:36:03+08:00",
-      "description": "假如連接不同時空區域的蟲洞存在，根據最新數學計算，只要使用一種具負能量密度的奇異物質，理論上不只可建造出讓人類 [&#8230;]",
+      "published_at": "2026-12-03T15:10:41+08:00",
+      "description": "隨著亞馬遜旗下低軌衛星服務 Amazon Leo 加速部署，台灣既有 28 GHz 頻段如何兼顧 5G 行動通 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -138,12 +138,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "加拿大遭駭客利用 AI 工具入侵，大量商業和軍事敏感文件遭洩",
-      "url": "https://infosecu.technews.tw/2026/12/02/canada-hacked-ai-tools-sensitive-commercial-military-documents-leaked/",
+      "title": "綠色金融破 2.7 兆元！富邦金 CDP 連三年摘 A 設 2030 化石燃料退場線",
+      "url": "https://finance.technews.tw/2026/12/03/cdp/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:30:17+08:00",
-      "description": "加拿大爆發重大網路安全事件。據《國家郵報》（National Post）取得的消息，駭客利用人工智慧（AI）工 [&#8230;]",
+      "published_at": "2026-12-03T15:05:46+08:00",
+      "description": "富邦金今日宣布 2025 年綠色金融實績突破 2.7 兆元，並進一步上調 2030 年目標至 3.2 兆元，明 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -151,12 +151,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "中廠急追、輝達聯手台積電搶導規格，專家示警：韓國記憶體黃金期恐只剩一兩年",
-      "url": "https://technews.tw/2026/12/02/south-koreas-semiconductor-crisis/",
+      "title": "Zara 母公司印地紡營收成長穩健  Q4 開局強勁",
+      "url": "https://finance.technews.tw/2026/12/03/inditex-reports-steady-revenue-growth-in-q3/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:20:15+08:00",
-      "description": "韓國半導體專家近日示警，韓國在全球記憶體晶片市場的領先地位正面臨快速侵蝕；目前儲存型快閃記憶體（NAND Fl [&#8230;]",
+      "published_at": "2026-12-03T15:00:06+08:00",
+      "description": "儘管零售業大環境面臨挑戰，西班牙快時尚巨頭、Zara 母公司印地紡（Inditex）第三季營收穩健成長，優於同 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -164,12 +164,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "年底紅包自己賺！台股 17 檔 ETF 除息有 5 檔年化配息率飆破 15%",
-      "url": "https://finance.technews.tw/2026/12/02/year-end-red-envelope/",
+      "title": "遠傳 5G SA 收費策略不同，井琪：如果每個人都是 VIP，就不是 VIP 了",
+      "url": "https://technews.tw/2026/12/03/fetnet-5g-sa-%e6%94%b6/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:16:57+08:00",
-      "description": "根據 CMoney 統計，12 月有 19 檔主被動台股 ETF 除息，目前仍有 17 檔台股 ETF 來得及 [&#8230;]",
+      "published_at": "2026-12-03T14:53:19+08:00",
+      "description": "國內三大電信業者日前相繼推出 5G SA 服務，相較於中華電信、台灣大哥大提供月租 1,399 元以上符合資格 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -177,12 +177,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高",
-      "url": "https://technews.tw/2026/12/02/q3-2026-nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth/",
+      "title": "美國對中出口管制擴大，輝達 AI 供應鏈現階段出貨全面踩煞車",
+      "url": "https://technews.tw/2026/12/03/nvidia-ai-supply-chain-shipments-hit-the-brakes-across-the-board/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:15:38+08:00",
-      "description": "Counterpoint Research 最新報告顯示，受人工智慧基礎設施需求強勁帶動，全球 NAND 快閃 [&#8230;]",
+      "published_at": "2026-12-03T14:50:44+08:00",
+      "description": "美國於 11 月 17 日宣布新出口管制，限制中國取得先進晶片與高效能伺服器，衝擊程度超出市場預期，導致輝達（ [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -190,12 +190,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "躲過三款資安工具檢測，假冒 Claude Code 外掛竊取用戶密碼",
-      "url": "https://infosecu.technews.tw/2026/12/02/fake-claude-code-plugins/",
+      "title": "牧德11月營收月增0.5%",
+      "url": "https://finance.technews.tw/2026/12/03/machvision-3563-202611-financial-report/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:13:27+08:00",
-      "description": "隨著代理式 AI（Agentic AI）快速普及，第三方 AI 技能（Skills）及外掛程式（Plugins [&#8230;]",
+      "published_at": "2026-12-03T14:50:02+08:00",
+      "description": "牧德（3563）公布 11 月合併營收 4.05 億元，較上（10）月成長 0.5%，與去年同期相比為年增 7 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -203,12 +203,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "從電網調度到核融合，輝達擴大 AI 能源版圖",
-      "url": "https://technews.tw/2026/12/02/nvidia-expands-ai-energy-footprint-grid-dispatch-nuclear-fusion/",
+      "title": "不只間諜疑雲，美議員揭黃仁勳中國關係、矛頭指向商務部",
+      "url": "https://technews.tw/2026/12/03/top-republican-alleges-larger-nvidia-china-scandal/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:12:08+08:00",
-      "description": "AI 資料中心快速擴建，如何兼顧算力需求與電網穩定性，已成為科技及能源產業共同面臨的挑戰。輝達宣布攜手多家能源 [&#8230;]",
+      "published_at": "2026-12-03T14:50:00+08:00",
+      "description": "美國聯邦眾議院外交事務委員會主席馬斯特指控，黃仁勳與中國往來不只涉及疑似間諜黃樂，還牽涉多項與中國政權有關運算 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -216,12 +216,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "紐時揭台灣晶片製造大勝原因：政府以商業眼光扶持",
-      "url": "https://technews.tw/2026/12/02/what-taiwan-can-teach-america-about-building-a-chip-industry/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-02T10:10:37+08:00",
-      "description": "《紐約時報》撰文指出，台灣發展出新竹科學園區和台積電，崛起為高科技經濟體，並成為人工智慧（AI）熱潮不可或缺的 [&#8230;]",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "source": "coindesk.com",
+      "category": "crypto",
+      "published_at": "2026-12-03T14:46:21+08:00",
+      "description": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -229,12 +229,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "繞東南亞取輝達晶片？Megaspeed 133 億美元交易曝光，牽涉中國阿里巴巴、浪潮供應鏈",
-      "url": "https://technews.tw/2026/12/02/megaspeed-records-nvidia-china-company/",
+      "title": "信邦 11 月營收年增 35%，工業應用扛起成長大旗",
+      "url": "https://technews.tw/2026/12/03/sinbon-nov-revenue-up-35-percent-industrial-applications/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:10:27+08:00",
-      "description": "根據路透社檢視新加坡企業 Megaspeed 內部文件發現，該公司在 2024 至 2025 年間，涉及總額高 [&#8230;]",
+      "published_at": "2026-12-03T14:43:37+08:00",
+      "description": "信邦營收再創新高，11 月自結合併營收達 34.52 億元，月增 1.86%、年增 35.34%，連續 8 個 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -242,12 +242,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "高通下代旗艦晶片 SM8A75 傳取消 LPDDR6 支援，記憶體頻寬恐比前代少 25%",
-      "url": "https://technews.tw/2026/12/02/qualcomms-next-flagship-snapdragon-takes-a-disappointing-step-backward/",
+      "title": "輝達法務長作證與黃仁勳說法有落差，公司聲明強調法遵",
+      "url": "https://finance.technews.tw/2026/12/03/nvidia-clo-testimony-contradicts-jensen-huang-compliance/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:05:57+08:00",
-      "description": "Notebookcheck 引述匿名爆料者指出，Snapdragon 8 Elite Extreme Gen  [&#8230;]",
+      "published_at": "2026-12-03T14:40:31+08:00",
+      "description": "輝達法務長泰特今天赴美國聯邦眾議院閉門作證，與執行長黃仁勳昨天的證詞出現多處落差，遭議員批評法遵權責不清，輝達 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -255,12 +255,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "福特不堪德國高昂製造成本，關廠轉向中法合作生產",
-      "url": "https://technews.tw/2026/12/02/ford-germany-high-costs-plant-closure-china-france-production-shift/",
+      "title": "精測11月營收8.01 億元",
+      "url": "https://finance.technews.tw/2026/12/03/chpt-6510-202611-financial-report/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T10:00:59+08:00",
-      "description": "福特 1 日宣布關閉德國最後一座汽車製造廠，3 年前福特斥資 20 億美元將這座工廠轉型為電動車生產基地，但未 [&#8230;]",
+      "published_at": "2026-12-03T14:40:05+08:00",
+      "description": "精測（6510）今（3）日公布 11 月營收，達 8.01 億元，較 10 月成長 14.1%，較去年同期成長 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -268,12 +268,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "勁敵變隊友 Cerebras 攜輝達搶攻 AI 代理  股價飆 17%",
-      "url": "https://finance.technews.tw/2026/12/02/cerebras-stock-soars-17-percent-on-nvidia-ai-inference-partnership/",
+      "title": "全新11月營收4.68 億元",
+      "url": "https://finance.technews.tw/2026/12/03/vpec-2455-202611-financial-report/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-02T09:50:29+08:00",
-      "description": "人工智慧（AI）技術一日千里，具備自主決策與任務執行能力的 AI 代理（AI Agent）迅速崛起，促使 AI [&#8230;]",
+      "published_at": "2026-12-03T14:40:04+08:00",
+      "description": "全新（2455）今（3）日公布 11 月營收，達 4.68 億元，較 10 月成長 -0.7%，較去年同期成長 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
