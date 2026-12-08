@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:41:47.108748+08:00",
+  "updated_at": "2026-12-08T10:24:00.550403+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,26 +7,26 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 48423,
-      "change": 10.25
+      "price": 47069,
+      "change": 0.19
     },
     "ETH": {
-      "price": 1502.12,
-      "change": 7.59
+      "price": 1434.92,
+      "change": -1.58
     },
     "SOL": {
-      "price": 62.7,
-      "change": 6.06
+      "price": 59.35,
+      "change": -4.0
     }
   },
   "articles": [
     {
-      "title": "崇越海外營收大躍進，11 月營收年增逾五成",
-      "url": "https://finance.technews.tw/2026/12/07/topcos-overseas-revenue-surges/",
+      "title": "單張破百億畫素、收錄 3 億顆恆星，NASA 羅曼太空望遠鏡首批深空影像震撼亮相",
+      "url": "https://technews.tw/2026/12/08/roman-space-telescope-first-images/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:40:57+08:00",
-      "description": "半導體材料商崇越科技公告 11 月合併營收達 86.17 億元，月增 5.26%，較 2025 年同期的 57 [&#8230;]",
+      "published_at": "2026-12-08T10:20:18+08:00",
+      "description": "美國航太總署（NASA）於 12 月 7 日在舊金山舉行的美國地球物理聯合會（AGU）年會上，正式公布造價逾  [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -34,12 +34,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "技嘉11月營收629.53 億元",
-      "url": "https://finance.technews.tw/2026/12/07/gigabyte-2376-202611-financial-report/",
+      "title": "60TB 級硬碟不遠了？日本團隊用 AI 攻克磁性薄膜難題",
+      "url": "https://technews.tw/2026/12/08/japanese-researchers-use-ai-to-map-hard-drive-media/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:40:05+08:00",
-      "description": "技嘉（2376）今（7）日公布 11 月營收，達 629.53 億元，較 10 月成長 -6.1%，較去年同期 [&#8230;]",
+      "published_at": "2026-12-08T10:15:44+08:00",
+      "description": "日本國立研究開發法人物質‧材料研究機構（NIMS）研究團隊運用人工智慧與機器學習，大幅縮短下一代硬碟磁性材料的 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -47,12 +47,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "旺宏11月營收79.80 億元",
-      "url": "https://finance.technews.tw/2026/12/07/macronix-2337-202611-financial-report/",
+      "title": "奧特曼稱人類正處「奇點前夕」，籲設 AI 自我演進上限、由美政府主導密碼學監管",
+      "url": "https://technews.tw/2026/12/08/sam-altman-ai-singularity/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:40:02+08:00",
-      "description": "旺宏（2337）今（7）日公布 11 月營收，達 79.80 億元，較 10 月成長 -5.2%，較去年同期成 [&#8230;]",
+      "published_at": "2026-12-08T10:10:30+08:00",
+      "description": "OpenAI 執行長奧特曼（Sam Altman）在 12 月 6 日上線的《The a16z Show》Po [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -60,12 +60,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "科技巨頭搶進馬來西亞綠電市場，亞馬遜簽下最長 30 年購電協議",
-      "url": "https://technews.tw/2026/12/07/tech-giants-malaysia-green-energy-amazon-30-year-ppa/",
+      "title": "SpaceX 併購破局，特斯拉自駕計程車與機器人計畫面臨考驗",
+      "url": "https://technews.tw/2026/12/08/spacex-merger-fails-tesla-robotaxi-robot-plans-face-challenges/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:38:22+08:00",
-      "description": "根據外電報導，馬來西亞太陽能開發商 Solarvest 近日證實，已與亞馬遜旗下 Amazon Data Se [&#8230;]",
+      "published_at": "2026-12-08T10:05:33+08:00",
+      "description": "美國電動車大廠特斯拉（Tesla）與 SpaceX 的合併談判意外破局，使特斯拉面臨沉重壓力，必須證明對自駕計 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -73,12 +73,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
-      "url": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
+      "title": "SOFC、液冷雙引擎爆發，高力獲外資喊價 1,700 元",
+      "url": "https://technews.tw/2026/12/08/sofc-liquid-cooling-dual-engines-huali-target-1700/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:30:13+08:00",
-      "description": "據《財星》（Fortune）報導，一名就讀新加坡國立大學（National University of Sin [&#8230;]",
+      "published_at": "2026-12-08T10:03:15+08:00",
+      "description": "受惠於 AI 資料中心自主發電及液冷散熱需求持續攀升，高力旗下固態氧化物燃料電池（SOFC）及液冷散熱業務同步 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -86,12 +86,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "京元電子11月營收44.70 億元",
-      "url": "https://finance.technews.tw/2026/12/07/kyec-2449-202611-financial-report/",
+      "title": "Intel 下代桌機旗艦 Nova Lake 傳直上 52 核心、288MB 大快取，正面迎戰 AMD 遊戲霸主地位",
+      "url": "https://technews.tw/2026/12/08/intel-new-chip-targets-amd/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:30:04+08:00",
-      "description": "京元電子（2449）今（7）日公布 11 月營收，達 44.70 億元，較 10 月成長 1.0%，較去年同期 [&#8230;]",
+      "published_at": "2026-12-08T10:00:44+08:00",
+      "description": "市場傳出，英特爾（Intel）下一代桌機處理器 Nova Lake 的高階旗艦規格再度浮上檯面，最受關注的型號 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -99,12 +99,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
-      "url": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
+      "title": "輝達風波燒到 AMD  分析師：中國業務、法遵大不同",
+      "url": "https://technews.tw/2026/12/08/amd-is-under-scrutiny-over-china-but-analysts-say-its-not-another-nvidia/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:20:48+08:00",
-      "description": "代替使用者購物、訂票、打客服電話的 AI 代理服務 Pickle 在韓國用戶急增，Naver、時尚品牌　Mus [&#8230;]",
+      "published_at": "2026-12-08T09:55:03+08:00",
+      "description": "輝達（Nvidia）出口管制風波延燒至主要競爭對手超微（AMD），引發外界對超微中國業務曝險的疑慮。不過，分析 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -112,12 +112,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "凱美11月營收6.11 億元",
-      "url": "https://finance.technews.tw/2026/12/07/teapo-2375-202611-financial-report/",
+      "title": "特斯拉無人車即將進軍 Vice City，服務範圍再擴大",
+      "url": "https://technews.tw/2026/12/08/tesla-cybercab-soon-available-miami/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:20:03+08:00",
-      "description": "凱美（2375）今（7）日公布 11 月營收，達 6.11 億元，較 10 月成長 4.0%，較去年同期成長  [&#8230;]",
+      "published_at": "2026-12-08T09:51:37+08:00",
+      "description": "特斯拉今日公告邁阿密 Robotaxi 服務範圍擴大，替 Cybercab 進駐鋪路。 特斯拉 Robotax [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -125,12 +125,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "北美訂單支撐，3Q26 全球前五大 Enterprise SSD 品牌營收季增 48.2%",
-      "url": "https://technews.tw/2026/12/07/top-five-enterprise-ssd-vendors-see-revenue-surge-over-48-in-3q26/",
+      "title": "微軟 AI 執行長談研發策略：刻意落後 OpenAI 兩到三個月，避開尖端高成本與高風險",
+      "url": "https://technews.tw/2026/12/08/microsoft-ai-strategy/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:15:06+08:00",
-      "description": "根據 TrendForce 最新記憶體產業研究，2026 年第三季北美市場持續擴大 AI 代理（AI Agen [&#8230;]",
+      "published_at": "2026-12-08T09:50:31+08:00",
+      "description": "微軟 AI 執行長穆斯塔法·蘇萊曼（Mustafa Suleyman）於美東時間 7 日表示，微軟在模型研發上 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -138,12 +138,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "馬斯克與比爾蓋茲口水戰升溫，為 DOGE 刪減 USAID 預算與媒體捐款隔空交火",
-      "url": "https://technews.tw/2026/12/07/elon-musk-bill-gates-clash/",
+      "title": "超強聖嬰真正考驗才開始，全球經濟損失恐延續五年以上",
+      "url": "https://technews.tw/2026/12/08/the-true-test-of-the-super-el-nino-has-only-just-begun-global-economic-losses-to-be-severe-for-over-five-years/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:10:42+08:00",
-      "description": "特斯拉（Tesla）與 SpaceX 執行長馬斯克（Elon Musk）和微軟（Microsoft）共同創辦人 [&#8230;]",
+      "published_at": "2026-12-08T09:50:01+08:00",
+      "description": "地球正面臨有紀錄以來最強聖嬰，在全球暖化的背景下，極端高溫、乾旱、洪災及糧食減產的風險同步升高。然而，聖嬰現象 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -151,12 +151,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "威剛 11 月營收月減 8%，年增 180.2%，前 11 個月年增仍達 217.7%",
-      "url": "https://finance.technews.tw/2026/12/07/adatas-november-revenue-fell-8-month-on-month/",
+      "title": "研華 11 月營收 116.94 億創高！大摩看好第四季淡季不淡喊目標價上 720 元",
+      "url": "https://finance.technews.tw/2026/12/08/intelligent-system/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:10:18+08:00",
-      "description": "威剛科技公布 11 月合併營收，較 10 月份的 170.63 億元衰退 8.05%，但較 2025 年同期仍 [&#8230;]",
+      "published_at": "2026-12-08T09:46:02+08:00",
+      "description": "研華公告 11 月合併營收達 116.94 億元，月增 3%，年增 98%，一舉改寫單月歷史新高紀錄，摩根士丹 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -164,12 +164,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "致茂11月營收53.36 億元",
-      "url": "https://finance.technews.tw/2026/12/07/chroma-2360-202611-financial-report/",
+      "title": "摩根大通執行長戴蒙看好 Starlink 取代海底電纜，馬斯克澄清：要等 V4",
+      "url": "https://technews.tw/2026/12/08/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:10:03+08:00",
-      "description": "致茂（2360）今（7）日公布 11 月營收，達 53.36 億元，較 10 月成長 -14.7%，較去年同期 [&#8230;]",
+      "published_at": "2026-12-08T09:45:46+08:00",
+      "description": "特斯拉（Tesla）與 SpaceX 執行長馬斯克（Elon Musk）近日在 X 上表示，SpaceX 尚未 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -177,12 +177,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "台股創史上第四慘轉熊市？國泰林啟超定調「估值調整非衰退」迎 K 型成長",
-      "url": "https://finance.technews.tw/2026/12/07/bear-market/",
+      "title": "ASIC 加速導入液冷，外資看好散熱雙雄 2027 年營運動能",
+      "url": "https://finance.technews.tw/2026/12/08/2027-asic-avc-auras/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:08:55+08:00",
-      "description": "台股今日遭遇沉重賣壓，終場重挫 2,077.18 點，收在 38,886.28 點，失守 39,000 點大關 [&#8230;]",
+      "published_at": "2026-12-08T09:44:28+08:00",
+      "description": "隨著 AI 伺服器功耗及運算密度持續提升，液冷散熱需求進一步擴大，且成長動能逐漸從 GPU 平台延伸至客製化晶 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -190,12 +190,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "樹莓派 5 的 16GB 版售價達上市價三倍，漲幅幾乎全來自記憶體",
-      "url": "https://technews.tw/2026/12/07/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/",
+      "title": "韓國國家 AI 資料中心遭駭，輝達 GPU 驅動程式漏洞疑成破口",
+      "url": "https://infosecu.technews.tw/2026/12/08/south-korea-ai-center-hacked-nvidia-gpu-vulnerability/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:00:23+08:00",
-      "description": "樹莓派（Raspberry Pi）16GB 版 Pi 5 的售價，從 2025 年 1 月上市時 120 美元 [&#8230;]",
+      "published_at": "2026-12-08T09:40:21+08:00",
+      "description": "韓國 NHN 公司旗下雲端子公司 NHN Cloud 表示，駭客利用輝達繪圖處理器驅動程式的漏洞，入侵其在光州 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -203,12 +203,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "禾伸堂11月營收14.34 億元",
-      "url": "https://finance.technews.tw/2026/12/07/holy-stone-3026-202611-financial-report/",
+      "title": "聯亞拚明後年產能年增 150%，高盛點讚、目標價喊上 4,490 元",
+      "url": "https://technews.tw/2026/12/08/goldman-sachs-see-landmark/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:00:03+08:00",
-      "description": "禾伸堂（3026）今（7）日公布 11 月營收，達 14.34 億元，較 10 月成長 0.2%，較去年同期成 [&#8230;]",
+      "published_at": "2026-12-08T09:39:39+08:00",
+      "description": "美系外資高盛出具最新報告指出，聯亞預期在矽光子市場強勁成長，NPO 與 CPO 技術轉型將進一步擴大市場規模， [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -216,12 +216,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "聯卡中心斥資逾 10 億元興建內湖新資料中心，預計 2029 年完工啟用",
-      "url": "https://technews.tw/2026/12/07/nccc-invests-over-nt1-billion-to-build-new-data-center-in-neihu/",
+      "title": "范斯籲強化出口管制、輝達吐光黃仁勳復職漲幅",
+      "url": "https://technews.tw/2026/12/08/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T16:00:03+08:00",
-      "description": "因應人工智慧（AI）、雲端運算及金融科技快速發展，加上信用卡與多元支付方式日益普及，財團法人聯合信用卡處理中心 [&#8230;]",
+      "published_at": "2026-12-08T09:35:46+08:00",
+      "description": "美國副總統范斯（JD Vance）週一（12 月 7 日）表示，輝達（Nvidia）執行長黃仁勳（Jensen [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -229,12 +229,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 陪伴裝置愈來愈多，夏普再推萬元級機器人",
-      "url": "https://technews.tw/2026/12/07/ai-robot-armi/",
+      "title": "歐盟通過共同原則，德國明春啟動國家級 AI 監管沙盒",
+      "url": "https://technews.tw/2026/12/08/eu-common-principles-germany-national-ai-regulatory-sandbox/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T15:57:43+08:00",
-      "description": "隨著生成式 AI 技術逐漸成熟，近年科技業者陸續推出主打情感交流與日常陪伴的實體 AI 裝置，HTC 日前也在 [&#8230;]",
+      "published_at": "2026-12-08T09:30:54+08:00",
+      "description": "歐盟理事會 4 日通過「監管沙盒共同原則」建議案，盼減少企業拓展歐洲市場面臨的法規障礙；德國預計明年春季提前開 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -242,12 +242,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 威脅加密系統，比特幣近三年低點徘徊",
-      "url": "https://infosecu.technews.tw/2026/12/07/ai-threatens-encryption-bitcoin-three-year-low/",
+      "title": "睡眠不足如何挽救記憶力，研究：短時運動媲美午睡",
+      "url": "https://technews.tw/2026/12/08/how-to-salvage-memory-after-sleep-deprivation-study-finds-20-minutes-of-exercise-is-as-effective-as-90-minutes-of-extra-sleep/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T15:55:49+08:00",
-      "description": "比特幣（Bitcoin）今天在近三年低點附近徘徊，主因加密貨幣市場憂心人工智慧（AI）進展可能有助破解當前加密 [&#8230;]",
+      "published_at": "2026-12-08T09:23:52+08:00",
+      "description": "現代人生活忙碌，睡眠不足已成為普遍的健康問題，不僅容易造成疲勞，也會影響大腦認知功能及記憶力。加拿大最新研究發 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -255,12 +255,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "旺宏 11 月營收年增達 226.5%，前 11 個月累計營收年增也達 167.5%",
-      "url": "https://finance.technews.tw/2026/12/07/macronixs-november-revenue-surges-226-5-year-on-year/",
+      "title": "SpaceX、特斯拉併購破局  分析：股東未必吃虧",
+      "url": "https://finance.technews.tw/2026/12/08/spacex-tesla-merger-fails-shareholder-impact-analysis/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T15:50:43+08:00",
-      "description": "記憶體大廠旺宏電子公布內部自行結算之 2026 年 11 月份合併營收為新台幣 79.80 億元，較上月的 8 [&#8230;]",
+      "published_at": "2026-12-08T09:20:46+08:00",
+      "description": "億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司 SpaceX 及特斯拉（Tesla）週一（12 月  [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
@@ -268,12 +268,12 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "AI 密碼學研究牽動國安，奧特曼稱美政府有意介入監管",
-      "url": "https://infosecu.technews.tw/2026/12/07/ai-cryptography-research-national-security-altman-us-regulation/",
+      "title": "上銀 11 月營收 29.02 億創高！大摩喊訂單到明年 8 月維持目標價 450 元",
+      "url": "https://finance.technews.tw/2026/12/08/ball-screw/",
       "source": "technews.tw",
       "category": "tw_stocks",
-      "published_at": "2026-12-07T15:50:08+08:00",
-      "description": "OpenAI 執行長奧特曼（Sam Altman）在 Podcast 節目中透露，美國政府有意對頂尖人工智慧（ [&#8230;]",
+      "published_at": "2026-12-08T09:19:51+08:00",
+      "description": "上銀公布 2026 年 11 月合併營收 29.02 億元，月增 2%，年增 33%，再度改寫歷史新高紀錄，摩 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
