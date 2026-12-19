@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:36:49.382137+08:00",
+  "updated_at": "2026-12-20T05:32:11.071992+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,19 +7,97 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 47100,
-      "change": 5.95
+      "price": 47168,
+      "change": 3.53
     },
     "ETH": {
-      "price": 1559.97,
-      "change": 8.5
+      "price": 1556.16,
+      "change": 3.92
     },
     "SOL": {
-      "price": 60.22,
-      "change": 9.04
+      "price": 60.14,
+      "change": 5.09
     }
   },
   "articles": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-20T04:43:28+08:00",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-20T04:05:57+08:00",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "宇宙 22 億歲時就已成形，天文學家確認目前已知最遙遠的大質量星系團",
+      "url": "https://technews.tw/2026/12/20/most-distant-massive-galaxy-cluster-ever-discovered/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-20T00:00:58+08:00",
+      "description": "星系團是宇宙中由大量星系、氣體與暗物質組成的大型結構，研究其形成與演化，有助於了解宇宙大尺度結構的成長。研究團 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "為何女性普遍比男性長壽？大型研究曝新線索：血中「酪胺酸」偏高恐讓男性少活 0.91 年",
+      "url": "https://technews.tw/2026/12/20/higher-tyrosine-concentration-associated-shorter-lifespan-men/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-20T00:00:55+08:00",
+      "description": "一項分析超過 27 萬人資料的大型研究發現，血液中「酪胺酸」濃度較高，與男性預期壽命較短有關，遺傳分析推估可能 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "大霹靂後 13 億年即「熄火」，天文團隊確認已知最古老靜止星系群",
+      "url": "https://technews.tw/2026/12/20/universe-stopped-star-formation-subaru-telescope-earliest-galaxy-group/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-20T00:00:49+08:00",
+      "description": "天文學家發現一個極為古老的星系群，其中一個星系在宇宙大霹靂後僅 13 億年就已停止形成新恆星，鄰近的數個星系卻 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "德晉遭美列入出口管制實體清單，重訊強調為前員工個人行為",
+      "url": "https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-19T21:30:12+08:00",
+      "description": "美國商務部工業與安全局（BIS）於18日宣布，新增47個實體列入出口管制「實體清單」（Entity List） [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
     {
       "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
       "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
@@ -157,123 +235,6 @@
       "category": "tw_stocks",
       "published_at": "2026-12-19T11:45:47+08:00",
       "description": "人工智慧公司Anthropic週五股價大漲12%，市值首度突破2兆美元。截至美東時間2026年12月18日收盤 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
-      "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T11:15:07+08:00",
-      "description": "OpenAI 宣布 ChatGPT 的語音操控電腦模式 Skydive 登陸 Windows 桌面應用程式，並 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "從《魔獸世界》公會會長到 Twitch 新任執行長，吉列特揭打遊戲練出的六大管理能力",
-      "url": "https://finance.technews.tw/2026/12/19/6-lessons-twitch-new-ceo-learned-from-wow/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T11:00:42+08:00",
-      "description": "亞馬遜（Amazon）旗下直播平台 Twitch 3 日宣布，2027 年 1 月起由史蒂芬·吉列特（Step [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見",
-      "url": "https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T11:00:29+08:00",
-      "description": "根據路透社取得的一封董事會信函，人工智慧晶片大廠輝達（NVIDIA）董事會向美國聯邦參議員科里・布克（Cory [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "techcrunch.com",
-      "category": "startup",
-      "published_at": "2026-12-19T10:45:00+08:00",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
-      "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T10:38:54+08:00",
-      "description": "OpenAI 更新 ChatGPT 語音，GPT-Live-1.2 可在聆聽與說話的同時處理鏡頭或螢幕畫面，i [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
-      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T10:30:04+08:00",
-      "description": "AI 代理（AI agent）能在數秒內處理完例行工作，卻可能把耗時數小時的棘手案件留給專業人員。薩盧賈（Ra [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
-      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T10:27:24+08:00",
-      "description": "Google 於近日發表 Gemini Helium，鎖定除錯、多步驟辦公任務等大量工作，聲稱程式開發回合速度 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
-      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T10:00:54+08:00",
-      "description": "技嘉旗下專攻 AI 伺服器的技鋼科技，10 日啟用位於土城的 AI 算力中心，並由新成立的子公司「技算力」負責 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
-      "url": "https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-19T10:00:40+08:00",
-      "description": "南韓《韓國經濟新聞》（KED Global）報導指出，中國三大科技大廠阿里巴巴（Alibaba）、字節跳動（B [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
