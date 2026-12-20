@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:42:53.819756+08:00",
+  "updated_at": "2026-12-21T05:49:14.214493+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,19 +7,97 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 46484,
-      "change": -1.16
+      "price": 46344,
+      "change": -1.9
     },
     "ETH": {
-      "price": 1553.27,
-      "change": -0.12
+      "price": 1537.51,
+      "change": -1.64
     },
     "SOL": {
-      "price": 59.93,
-      "change": -0.29
+      "price": 59.51,
+      "change": -1.44
     }
   },
   "articles": [
+    {
+      "title": "‘Dune’ director says there’s ‘no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-21T05:48:42+08:00",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph.com",
+      "category": "crypto",
+      "published_at": "2026-12-21T03:00:00+08:00",
+      "description": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-21T01:26:34+08:00",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-21T01:05:00+08:00",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "techcrunch.com",
+      "category": "startup",
+      "published_at": "2026-12-21T00:10:00+08:00",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph.com",
+      "category": "crypto",
+      "published_at": "2026-12-20T22:00:00+08:00",
+      "description": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -196,84 +274,6 @@
       "category": "tw_stocks",
       "published_at": "2026-12-20T14:30:42+08:00",
       "description": "SSD 以 NAND 快閃記憶體儲存資料，晶片內數十億個微小單元透過捕捉電荷的方式記錄 1 與 0，不需移動實 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
-      "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T14:26:04+08:00",
-      "description": "國泰世華銀行今天上午傳出資安異常，多名用戶在社群上反應大量收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "廣受好評的 Apple 裝置管理工具 iMazing 推出 3.7 版本，首度支援 Android",
-      "url": "https://technews.tw/2026/12/20/digidna-imazing-3-7/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T14:00:45+08:00",
-      "description": "DigiDNA 17 日推出 iMazing 3.7，讓這款世界級 Apple 裝置管理工具首度支援 Andr [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "資生堂關上海廠、賣北京廠，背後藏「換個方式賺錢」的務實盤算",
-      "url": "https://finance.technews.tw/2026/12/20/shiseido-to-close-shanghai-factory/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T14:00:34+08:00",
-      "description": "雀躍迎接 2027 年倒計時的此刻，日本化妝品巨頭資生堂（SHISEIDO）在中國的工廠，卻吹起了熄燈號。12 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "歐美六大主流媒體評論版陷 AI 爭議，GPTZero 揭：12.5% 客座投書疑由 AI 執筆",
-      "url": "https://technews.tw/2026/12/20/study-six-media-guest-articles-ai-traces/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T13:30:05+08:00",
-      "description": "AI 偵測公司 GPTZero 最新研究指出，歐美主流媒體的評論版面正面臨 AI 寫作滲透的爭議。該公司向《財 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Muse「興趣」分享對話摘要，串聯 Instagram、Facebook 個人化廣告",
-      "url": "https://technews.tw/2026/12/20/meta-introduces-the-muse-interests-connector/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T12:34:39+08:00",
-      "description": "Meta 為個人 AI Agent 新推出「興趣」，是一項自行選擇是否啟用的全新連接器，可讓 Muse 與 M [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "替 AI 打造一個 Google，新創 Exa 靠「不賣廣告、預測下一個連結」搶占搜尋新戰場",
-      "url": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-20T11:00:07+08:00",
-      "description": "AI 搜尋新創 Exa Labs（以下簡稱 Exa）在 12 月 9 日宣布完成 5 億美元（約新台幣 165 [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
