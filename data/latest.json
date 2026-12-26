@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:21:26.264907+08:00",
+  "updated_at": "2026-12-26T21:31:18.004654+08:00",
   "market_sentiment": {
     "score": 50,
     "label": "中性",
@@ -7,19 +7,97 @@
   },
   "key_prices": {
     "BTC": {
-      "price": 48931,
-      "change": -1.59
+      "price": 49308,
+      "change": -0.49
     },
     "ETH": {
-      "price": 1559.13,
-      "change": -0.86
+      "price": 1576.33,
+      "change": -0.52
     },
     "SOL": {
-      "price": 59.85,
-      "change": -2.92
+      "price": 60.15,
+      "change": -2.03
     }
   },
   "articles": [
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph.com",
+      "category": "crypto",
+      "published_at": "2026-12-26T20:00:00+08:00",
+      "description": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
+      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-26T17:43:59+08:00",
+      "description": "AI 從企業獲利題材轉變為總體經濟驅動力量，相關融資需求達到前所未有的規模，實質殖利率攀升至數十年高點，PIM [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-26T16:30:06+08:00",
+      "description": "隨著 AI 資料中心在美國各地大舉興建，龐大的能源消耗與地方反彈正引發熱議。《富比士》（Forbes）專欄作者 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "研究發現癌細胞會互相輸送 DNA 原料，協助彼此撐過化療",
+      "url": "https://technews.tw/2026/12/26/scientists-discover-cancer-cells-help-each-other-to-survive-chemotherapy/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-26T15:30:39+08:00",
+      "description": "南丹麥大學（University of Southern Denmark）發現，腫瘤細胞可透過細胞間的微小連結 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
+      "url": "https://technews.tw/2026/12/26/net-zero-taiwan/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-26T15:03:57+08:00",
+      "description": "迎戰 AI 算力缺電與碳費夾擊，由貿協與 SEMI 旗下綠能暨永續發展聯盟（GESA）聯手主辦的「台灣國際淨零 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
+    {
+      "title": "低價值麵包蟲殼躍升穿戴黑科技，觸控手背貼片就能無線指揮四足機器人",
+      "url": "https://technews.tw/2026/12/26/scientists-mealworms-electronic-skin-control-robots/",
+      "source": "technews.tw",
+      "category": "tw_stocks",
+      "published_at": "2026-12-26T15:00:36+08:00",
+      "description": "未來只要輕觸手背上的「電子皮膚」（e-skin）貼片，就能即時操控家務機器人。這項穿戴式裝置如今已成真，但原料 [&#8230;]",
+      "claude_summary": "—",
+      "claude_sentiment": "neutral",
+      "claude_impact": "low",
+      "claude_affected_assets": [],
+      "claude_takeaway": "—"
+    },
     {
       "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
       "url": "https://technews.tw/2026/12/26/pgi-denodo-tableau-manufacturing-ai-agent-data-governance/",
@@ -60,7 +138,7 @@
       "claude_takeaway": "—"
     },
     {
-      "title": "外資狂倒、散戶硬接！財經專家韭菜叔叔揭 2027 年台股三大籌碼訊號",
+      "title": "揮別黃仁勳換辛曉琪！專家揭台股「三大籌碼訊號」與「12 字選股心法」",
       "url": "https://finance.technews.tw/2026/12/26/institutional-participation-rate/",
       "source": "technews.tw",
       "category": "tw_stocks",
@@ -196,84 +274,6 @@
       "category": "tw_stocks",
       "published_at": "2026-12-26T08:30:01+08:00",
       "description": "世界衛生組織（WHO）估計，全球約有 3.22 億人罹患憂鬱症，但約半數患者對第一種抗憂鬱藥物沒有反應，醫師往 [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "中信金砸 310 億元併安泰銀！0.86 倍股淨比一口氣拿 50 家分行，背後真正盤算曝光",
-      "url": "https://finance.technews.tw/2026/12/26/ctbc-bank-acquires-entie-bank/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-26T08:00:59+08:00",
-      "description": "中信金砸下 310 億元，取得安泰銀百分之百股權，也為安泰銀股東們長達多年的同床異夢畫下句點。但對中信金來說， [&#8230;]",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "techcrunch.com",
-      "category": "startup",
-      "published_at": "2026-12-26T07:25:29+08:00",
-      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph.com",
-      "category": "crypto",
-      "published_at": "2026-12-26T05:50:46+08:00",
-      "description": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph.com",
-      "category": "crypto",
-      "published_at": "2026-12-26T02:00:00+08:00",
-      "description": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph.com",
-      "category": "crypto",
-      "published_at": "2026-12-26T00:04:58+08:00",
-      "description": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "claude_summary": "—",
-      "claude_sentiment": "neutral",
-      "claude_impact": "low",
-      "claude_affected_assets": [],
-      "claude_takeaway": "—"
-    },
-    {
-      "title": "NASA 靠「海面反光」驗證新方法，未來從微弱星光找系外海洋有譜了",
-      "url": "https://technews.tw/2026/12/26/searching-for-exoplanet-oceans-through-distant-starlight/",
-      "source": "technews.tw",
-      "category": "tw_stocks",
-      "published_at": "2026-12-26T00:00:39+08:00",
-      "description": "尋找太陽系外是否存在適合生命居住的行星，天文學家或許可以從海洋反射的陽光找到線索。美國國家太空總署（NASA） [&#8230;]",
       "claude_summary": "—",
       "claude_sentiment": "neutral",
       "claude_impact": "low",
